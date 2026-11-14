@@ -1,0 +1,3 @@
+import FoundationModels
+
+print(SystemLanguageModel.default.availability)

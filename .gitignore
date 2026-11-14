@@ -1,0 +1,19 @@
+# Generated executables, application bundles, caches, and test output.
+/bin/
+/build/
+
+# Clipboard history, screenshots, logs, and other local runtime data.
+/runtime/
+
+# Original laptop's macOS preferences; do not restore these on another Mac.
+/backups/
+
+# Local credentials and editor/OS artifacts.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.pyc
